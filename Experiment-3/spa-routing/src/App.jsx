@@ -5,7 +5,7 @@ import Contact from "./components/Contact";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter> 
       <nav style={{ padding: "10px", background: "#eee" }}>
         <Link to="/">Home</Link> |{" "}
         <Link to="/about">About</Link> |{" "}
